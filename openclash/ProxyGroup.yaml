@@ -179,5 +179,8 @@ dns:
     - ipcelou-298103.appspot.com
     - api.ip.sb
     - faro-collector-prod-us-east-0.grafana.net
+    - cdn.paddle.com
+    - eu-assets.i.posthog.com
+    - checkout.paddle.com
     - geosite:connectivity-check
     - geosite:private
