@@ -24,3 +24,5 @@ payload:
   - '+.dpdns.org'
 #xda
   - '+.xdaforums.com'
+#openstreetmap
+  - '+.openstreetmap.org'
