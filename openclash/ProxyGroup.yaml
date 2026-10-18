@@ -157,7 +157,10 @@ dns:
     - +.lctianxing.top
     - +.dynv6.com
   ## LNA CORS
+    - cn.bing.com
     - www.bing.com
+    - vcf.bing.com
+    - storage.live.com
     - img.shields.io
     - frenck.dev
     - images.steamusercontent.com
@@ -176,6 +179,8 @@ dns:
     - img-s-msn-com.akamaized.net
     - ts1.tc.mm.bing.net
     - ts2.tc.mm.bing.net
+    - ts3.tc.mm.bing.net
+    - ts4.tc.mm.bing.net
     - ipcelou-298103.appspot.com
     - api.ip.sb
     - faro-collector-prod-us-east-0.grafana.net
