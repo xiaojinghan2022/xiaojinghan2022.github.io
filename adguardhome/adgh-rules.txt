@@ -65,6 +65,7 @@
 ||one.one.one^$dnstype=AAAA,dnsrewrite=NOERROR
 ||openai.com.cdn.cloudflare.net^$dnstype=AAAA,dnsrewrite=NOERROR
 ||openai.com^$dnstype=AAAA,dnsrewrite=NOERROR
+||openstreetmap.org^$dnstype=AAAA,dnsrewrite=NOERROR
 ||pages.dev^$dnstype=AAAA,dnsrewrite=NOERROR
 ||sora.com^$dnstype=AAAA,dnsrewrite=NOERROR
 ||steamcommunity.com^$dnstype=AAAA,dnsrewrite=NOERROR
