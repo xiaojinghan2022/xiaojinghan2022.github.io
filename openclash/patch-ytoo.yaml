@@ -6,6 +6,10 @@ proxy-groups+:
     exclude-type: direct
     filter: "(?i)韩国|kr"
   - name: Proxy
+    type: select
+    proxies:
+      - Proxies
+  - name: Proxy-fallback
     #type: select
     #type: url-test
     type: fallback
@@ -13,7 +17,7 @@ proxy-groups+:
     interval: 150
     #fallback: DIRECT
     proxies:
-      - Proxies
+      - Proxy
       - DIRECT
 proxy-groups*:
   where:
@@ -40,5 +44,6 @@ proxy-groups*:
   set:
     +proxies:
       - Proxy
+      - Proxy-fallback
     proxies-:
       - Proxies
