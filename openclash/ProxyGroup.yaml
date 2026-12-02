@@ -1,5 +1,13 @@
 [YAML]
 <proxy-groups>+:
+  - name: Claude
+    type: select
+    proxies:
+      - Proxy
+      - JP
+      - SG
+      - TW
+      - US
   - name: DLsite
     type: select
     proxies:
@@ -73,18 +81,42 @@ ip_rule: &ip_rule
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule.yaml
     path: ./rule_provider/PROXYRule.yaml
-  proxy_steam:
-    <<: *domain_rule
-    url: https://github.lctianxing.top/openclash/rule/PROXYRule-Steam.yaml
-    path: ./rule_provider/PROXYRule-Steam.yaml
   proxy_us:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-US.yaml
     path: ./rule_provider/PROXYRule-US.yaml
+  proxy_hk:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-HK.yaml
+    path: ./rule_provider/PROXYRule-HK.yaml
+  proxy_jp:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-JP.yaml
+    path: ./rule_provider/PROXYRule-JP.yaml
+  proxy_kr:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-KR.yaml
+    path: ./rule_provider/PROXYRule-KR.yaml
+  proxy_sg:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-SG.yaml
+    path: ./rule_provider/PROXYRule-SG.yaml
+  proxy_tw:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-TW.yaml
+    path: ./rule_provider/PROXYRule-TW.yaml
+  proxy_steam:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-Steam.yaml
+    path: ./rule_provider/PROXYRule-Steam.yaml
   proxy_openai:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-OpenAI.yaml
     path: ./rule_provider/PROXYRule-OpenAI.yaml
+  proxy_claude:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-Claude.yaml
+    path: ./rule_provider/PROXYRule-Claude.yaml
   proxy_dlsite:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-DLsite.yaml
@@ -128,9 +160,15 @@ ip_rule: &ip_rule
   - RULE-SET,bypass-list,DIRECT
   - RULE-SET,reject-list,REJECT
   - RULE-SET,route-optimization,Route-optimization
-  - RULE-SET,proxy_steam,Steam
   - RULE-SET,proxy_us,US
+  - RULE-SET,proxy_hk,HK
+  - RULE-SET,proxy_jp,JP
+  - RULE-SET,proxy_kr,KR
+  - RULE-SET,proxy_sg,SG
+  - RULE-SET,proxy_tw,TW
+  - RULE-SET,proxy_steam,Steam
   - RULE-SET,proxy_openai,OpenAI
+  - RULE-SET,proxy_claude,Claude
   - RULE-SET,proxy_dlsite,DLsite
   - RULE-SET,proxy_cloudflare,Cloudflare
   - RULE-SET,proxy_microsoft,Microsoft
