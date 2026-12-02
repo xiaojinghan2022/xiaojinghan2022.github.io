@@ -17,7 +17,7 @@ proxy-groups+:
     interval: 150
     #fallback: DIRECT
     proxies:
-      - Proxy
+      - Proxies
       - DIRECT
 proxy-groups*:
   where:
