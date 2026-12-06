@@ -8,6 +8,14 @@
       - SG
       - TW
       - US
+  - name: Gemini
+    type: select
+    proxies:
+      - Proxy
+      - JP
+      - SG
+      - TW
+      - US
   - name: DLsite
     type: select
     proxies:
@@ -117,6 +125,10 @@ ip_rule: &ip_rule
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-Claude.yaml
     path: ./rule_provider/PROXYRule-Claude.yaml
+  proxy_gemini:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-Gemini.yaml
+    path: ./rule_provider/PROXYRule-Gemini.yaml
   proxy_dlsite:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-DLsite.yaml
@@ -169,6 +181,7 @@ ip_rule: &ip_rule
   - RULE-SET,proxy_steam,Steam
   - RULE-SET,proxy_openai,OpenAI
   - RULE-SET,proxy_claude,Claude
+  - RULE-SET,proxy_gemini,Gemini
   - RULE-SET,proxy_dlsite,DLsite
   - RULE-SET,proxy_cloudflare,Cloudflare
   - RULE-SET,proxy_microsoft,Microsoft
