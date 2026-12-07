@@ -60,6 +60,11 @@
 ||cloudflarestream.com^$dnstype=AAAA,dnsrewrite=NOERROR
 ||cloudflarewarp.com^$dnstype=AAAA,dnsrewrite=NOERROR
 ||crixet.com^$dnstype=AAAA,dnsrewrite=NOERROR
+||discord.com^$dnstype=AAAA,dnsrewrite=NOERROR
+||discord.gg^$dnstype=AAAA,dnsrewrite=NOERROR
+||discord.media^$dnstype=AAAA,dnsrewrite=NOERROR
+||discordapp.com^$dnstype=AAAA,dnsrewrite=NOERROR
+||discordapp.net^$dnstype=AAAA,dnsrewrite=NOERROR
 ||dlaf.jp^$dnstype=AAAA,dnsrewrite=NOERROR
 ||dlsite.com^$dnstype=AAAA,dnsrewrite=NOERROR
 ||dlsite.jp^$dnstype=AAAA,dnsrewrite=NOERROR
