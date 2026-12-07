@@ -37,6 +37,18 @@ proxy-groups*:
       - 'TW'
       - 'US'
       - 'KR'
+proxy-groups*:
+  where:
+    name: Final
+    type: select
+  set:
+    +proxies:
+      - 'HK'
+      - 'JP'
+      - 'SG'
+      - 'TW'
+      - 'US'
+      - 'KR'
 <proxy-groups>*:
   where:
     name: '/^(?!.*(?:^HK$|^SG$|^JP$|^US$|^TW$|^KR$|^Proxy$|^Proxies$|DIRECT)).+$/'
