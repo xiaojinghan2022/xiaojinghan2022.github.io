@@ -1,4 +1,7 @@
 |android.googleapis.com$dnstype=AAAA,dnsrewrite=NOERROR
+|anthropic-com.ghost.io$dnstype=AAAA,dnsrewrite=NOERROR
+|anthropic.auth0.com$dnstype=AAAA,dnsrewrite=NOERROR
+|anthropic.com.cdn.cloudflare.net$dnstype=AAAA,dnsrewrite=NOERROR
 |browser-intake-datadoghq.com$dnstype=AAAA,dnsrewrite=NOERROR
 |firebaseinstallations.googleapis.com$dnstype=AAAA,dnsrewrite=NOERROR
 |github.global.ssl.fastly.net$dnstype=AAAA,dnsrewrite=NOERROR
