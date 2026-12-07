@@ -23,3 +23,9 @@ payload:
   - '+.xdaforums.com'
 #openstreetmap
   - '+.openstreetmap.org'
+#discord
+  - '+.discord.com'
+  - '+.discordapp.com'
+  - '+.discord.gg'
+  - '+.discord.media'
+  - '+.discordapp.net'
