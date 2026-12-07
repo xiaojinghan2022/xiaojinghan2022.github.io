@@ -37,6 +37,16 @@
     proxies:
       - DIRECT
       - Steam
+  - name: DNS-leak
+    type: select
+    proxies:
+      - Proxy
+      - DIRECT
+      - HK
+      - JP
+      - SG
+      - TW
+      - US
   - name: Route-optimization
     type: select
     proxies:
@@ -69,6 +79,10 @@ ip_rule: &ip_rule
     <<: *domain_rule
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt
     path: ./rule_provider/reject.txt
+  dns-leak:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-DNS-leak.yaml
+    path: ./rule_provider/PROXYRule-DNS-leak.yaml
   direct_rule:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/DIRECTRule.yaml
@@ -171,6 +185,7 @@ ip_rule: &ip_rule
   - IP-CIDR6, ::/0,DIRECT
   - RULE-SET,bypass-list,DIRECT
   - RULE-SET,reject-list,REJECT
+  - RULE-SET,dns-leak,DNS-leak
   - RULE-SET,route-optimization,Route-optimization
   - RULE-SET,proxy_us,US
   - RULE-SET,proxy_hk,HK
@@ -183,10 +198,10 @@ ip_rule: &ip_rule
   - RULE-SET,proxy_claude,Claude
   - RULE-SET,proxy_gemini,Gemini
   - RULE-SET,proxy_dlsite,DLsite
+  - RULE-SET,proxy_telegram,Telegram
   - RULE-SET,proxy_cloudflare,Cloudflare
   - RULE-SET,proxy_microsoft,Microsoft
   - RULE-SET,proxy_google,Google
-  - RULE-SET,proxy_telegram,Telegram
   - RULE-SET,direct_steam,DIRECT-Steam
   - RULE-SET,bilibili,Bilibili
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$,OpenAI
