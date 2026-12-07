@@ -167,6 +167,46 @@ ip_rule: &ip_rule
     <<: *ip_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYIP.yaml
     path: ./rule_provider/PROXYIP.yaml
+  proxy_ip_us:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-US.yaml
+    path: ./rule_provider/PROXYIP-US.yaml
+  proxy_ip_hk:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-HK.yaml
+    path: ./rule_provider/PROXYIP-HK.yaml
+  proxy_ip_jp:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-JP.yaml
+    path: ./rule_provider/PROXYIP-JP.yaml
+  proxy_ip_kr:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-KR.yaml
+    path: ./rule_provider/PROXYIP-KR.yaml
+  proxy_ip_sg:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-SG.yaml
+    path: ./rule_provider/PROXYIP-SG.yaml
+  proxy_ip_tw:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-TW.yaml
+    path: ./rule_provider/PROXYIP-TW.yaml
+  proxy_ip_openai:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-OpenAI.yaml
+    path: ./rule_provider/PROXYIP-OpenAI.yaml
+  proxy_ip_claude:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Claude.yaml
+    path: ./rule_provider/PROXYIP-Claude.yaml
+  proxy_ip_gemini:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Gemini.yaml
+    path: ./rule_provider/PROXYIP-Gemini.yaml
+  proxy_ip_telegram:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Telegram.yaml
+    path: ./rule_provider/PROXYIP-Telegram.yaml
   proxy_ip_google:
     <<: *ip_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYIP-Google.yaml
@@ -175,10 +215,10 @@ ip_rule: &ip_rule
     <<: *ip_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYIP-Cloudflare.yaml
     path: ./rule_provider/PROXYIP-Cloudflare.yaml
-  proxy_ip_telegram:
+  proxy_ip_microsoft:
     <<: *ip_rule
-    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Telegram.yaml
-    path: ./rule_provider/PROXYIP-Telegram.yaml
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Microsoft.yaml
+    path: ./rule_provider/PROXYIP-Microsoft.yaml
 
 +<rules>:
 ## FORCE_USE_IPV4
@@ -205,9 +245,19 @@ ip_rule: &ip_rule
   - RULE-SET,direct_steam,DIRECT-Steam
   - RULE-SET,bilibili,Bilibili
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$,OpenAI
+  - RULE-SET,proxy_ip_us,US,no-resolve
+  - RULE-SET,proxy_ip_hk,HK,no-resolve
+  - RULE-SET,proxy_ip_jp,JP,no-resolve
+  - RULE-SET,proxy_ip_kr,KR,no-resolve
+  - RULE-SET,proxy_ip_sg,SG,no-resolve
+  - RULE-SET,proxy_ip_tw,TW,no-resolve
+  - RULE-SET,proxy_ip_openai,OpenAI,no-resolve
+  - RULE-SET,proxy_ip_claude,Claude,no-resolve
+  - RULE-SET,proxy_ip_gemini,Gemini,no-resolve
+  - RULE-SET,proxy_ip_telegram,Telegram,no-resolve
   - RULE-SET,proxy_ip_google,Google,no-resolve
   - RULE-SET,proxy_ip_cloudflare,Cloudflare,no-resolve
-  - RULE-SET,proxy_ip_telegram,Telegram,no-resolve
+  - RULE-SET,proxy_ip_microsoft,Microsoft,no-resolve
   - RULE-SET,proxy_ip,Proxy,no-resolve
   - RULE-SET,proxy_rule,Proxy
   - RULE-SET,direct_rule,DIRECT
