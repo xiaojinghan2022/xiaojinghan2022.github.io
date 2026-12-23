@@ -7,6 +7,7 @@
 |checkonline.home-assistant.io$dnstype=AAAA,dnsrewrite=NOERROR
 |firebaseinstallations.googleapis.com$dnstype=AAAA,dnsrewrite=NOERROR
 |github.global.ssl.fastly.net$dnstype=AAAA,dnsrewrite=NOERROR
+|hatch.metaaivm.com$dnstype=AAAA,dnsrewrite=NOERROR
 |http-intake.logs.us5.datadoghq.com$dnstype=AAAA,dnsrewrite=NOERROR
 |login.live.com$dnstype=AAAA,dnsrewrite=NOERROR
 |o1158394.ingest.us.sentry.io$dnstype=AAAA,dnsrewrite=NOERROR
@@ -85,6 +86,8 @@
 ||google.com.hk^$dnstype=AAAA,dnsrewrite=NOERROR
 ||host.livekit.cloud^$dnstype=AAAA,dnsrewrite=NOERROR
 ||huggingface.co^$dnstype=AAAA,dnsrewrite=NOERROR
+||meta.ai^$dnstype=AAAA,dnsrewrite=NOERROR
+||muse.ai^$dnstype=AAAA,dnsrewrite=NOERROR
 ||nextcloud.com^$dnstype=AAAA,dnsrewrite=NOERROR
 ||nijiyome.jp^$dnstype=AAAA,dnsrewrite=NOERROR
 ||oaistatic.com^$dnstype=AAAA,dnsrewrite=NOERROR
