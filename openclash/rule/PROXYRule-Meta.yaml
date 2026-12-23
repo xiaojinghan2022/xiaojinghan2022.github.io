@@ -1,1 +1,4 @@
-payload: []
+payload:
+  - '+.meta.ai'
+  - '+.muse.ai'
+  - 'hatch.metaaivm.com'
