@@ -1,3 +1,4 @@
+---
 payload:
   - '+.nextcloud.com'
   - 'acme-v02.api.letsencrypt.org'
