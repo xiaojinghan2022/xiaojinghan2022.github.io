@@ -16,6 +16,15 @@
       - SG
       - TW
       - US
+  - name: Meta
+    type: select
+    proxies:
+      - Proxy
+      - HK
+      - JP
+      - SG
+      - TW
+      - US
   - name: DLsite
     type: select
     proxies:
@@ -143,6 +152,10 @@ ip_rule: &ip_rule
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-Gemini.yaml
     path: ./rule_provider/PROXYRule-Gemini.yaml
+  proxy_meta:
+    <<: *domain_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYRule-Meta.yaml
+    path: ./rule_provider/PROXYRule-Meta.yaml
   proxy_dlsite:
     <<: *domain_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYRule-DLsite.yaml
@@ -203,6 +216,10 @@ ip_rule: &ip_rule
     <<: *ip_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYIP-Gemini.yaml
     path: ./rule_provider/PROXYIP-Gemini.yaml
+  proxy_ip_meta:
+    <<: *ip_rule
+    url: https://github.lctianxing.top/openclash/rule/PROXYIP-Meta.yaml
+    path: ./rule_provider/PROXYIP-Meta.yaml
   proxy_ip_telegram:
     <<: *ip_rule
     url: https://github.lctianxing.top/openclash/rule/PROXYIP-Telegram.yaml
@@ -222,7 +239,7 @@ ip_rule: &ip_rule
 
 +<rules>:
 ## FORCE_USE_IPV4
-  - IP-CIDR6, ::/0,DIRECT
+  - IP-CIDR6, ::/0,REJECT
   - RULE-SET,bypass-list,DIRECT
   - RULE-SET,reject-list,REJECT
   - RULE-SET,dns-leak,DNS-leak
@@ -237,6 +254,7 @@ ip_rule: &ip_rule
   - RULE-SET,proxy_openai,OpenAI
   - RULE-SET,proxy_claude,Claude
   - RULE-SET,proxy_gemini,Gemini
+  - RULE-SET,proxy_meta,Meta
   - RULE-SET,proxy_dlsite,DLsite
   - RULE-SET,proxy_telegram,Telegram
   - RULE-SET,proxy_cloudflare,Cloudflare
@@ -254,6 +272,7 @@ ip_rule: &ip_rule
   - RULE-SET,proxy_ip_openai,OpenAI,no-resolve
   - RULE-SET,proxy_ip_claude,Claude,no-resolve
   - RULE-SET,proxy_ip_gemini,Gemini,no-resolve
+  - RULE-SET,proxy_ip_meta,Meta,no-resolve
   - RULE-SET,proxy_ip_telegram,Telegram,no-resolve
   - RULE-SET,proxy_ip_google,Google,no-resolve
   - RULE-SET,proxy_ip_cloudflare,Cloudflare,no-resolve

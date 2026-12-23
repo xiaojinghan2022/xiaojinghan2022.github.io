@@ -29,3 +29,5 @@ payload:
   - '+.discord.gg'
   - '+.discord.media'
   - '+.discordapp.net'
+#homeassistant
+  - 'checkonline.home-assistant.io'
